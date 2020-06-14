@@ -1,5 +1,3 @@
-# User manual
-
 > Warning: At the current stage, this software is not yet ready for general public use.
 It is advisable to have knowledge about C, Python and experiences on POSIX systems.
 
