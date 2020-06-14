@@ -1,1 +1,1 @@
-Welcome to the SpamSoup wiki!
+- [User manual](User-manual)
