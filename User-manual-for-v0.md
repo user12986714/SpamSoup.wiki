@@ -76,7 +76,7 @@ and the name of the user. "The user" refers to the author of the target post.
 `False` indicates to learn the post as a false positive.
 
 # Updating
-Minor releases are merging commits to branch `prod` of this Git repository.
+Minor releases are merging commits to branch `ver-0` of this Git repository.
 If one got source code by cloning the repository, one may simply perform `git pull`
 to get new commits.
 If the source code was get by downloading the tarball, it is not currently possible
