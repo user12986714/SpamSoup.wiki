@@ -27,7 +27,7 @@ This value should approximate the ratio of total spam to total non-spam
 in the production environment.
 
 ### 2.1 Installing dependencies
-In this release, `pip3` package `websocket-client` need to be installed.
+In this release, `pip3` package `websocket-client` and `requests` need to be installed.
 
 ## 3. Setup
 One may want to move files and/or change file names in `bin/`,
