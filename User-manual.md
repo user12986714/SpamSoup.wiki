@@ -8,3 +8,4 @@ This software is not yet suitable, but is designed to be in the future, for gene
 Major release:
 
 - [0 (Unsure)](User-manual-for-v0)
+- [1 (Config)](User-manual-for-v1)
